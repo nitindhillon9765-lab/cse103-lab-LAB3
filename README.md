@@ -1,81 +1,61 @@
 # CSE103 Lab — LAB 3: GitHub Collaboration & API Interaction
 
-![Last Commit](https://img.shields.io/github/last-commit/ashu2k71-bit/cse103-lab-LAB3)
+![Last Commit](https://img.shields.io/github/last-commit/nitindhillon9765-lab/cse103-lab-LAB3)
 ![Language](https://img.shields.io/badge/language-Python-blue)
 ![Status](https://img.shields.io/badge/status-active-brightgreen)
+
+## Student Details
+
+- **Name:** Nitin Dhillon
+- **Roll Number:** 2601730085
+- **Programme:** B.Tech CSE (AI & ML)
+- **University:** K.R. Mangalam University
 
 ## Overview
 
 This repository contains lab work for **LAB 3** of the
-Computer Fundamentals & Career Pathways (CSE103) course at
-**K.R. Mangalam University**, Gurugram.
+Computer Fundamentals & Career Pathways (CSE103) course
+at **K.R. Mangalam University**, Gurugram.
 
-**Author:** Ashwani Singh
+## Expected Repository Structure
 
-The lab covers Git repository management, GitHub collaboration,
-Markdown documentation, and REST API interaction.
-
-## Repository Structure
-
-| File | Purpose |
-|------|---------|
-| README.md | Project overview and instructions |
-| MARKDOWN_GUIDE.md | Markdown syntax reference and examples |
-| CHANGELOG.md | Version history |
-| main.py | Primary Python script |
-| .gitignore | Files excluded from Git tracking |
+```text
+cse103-lab-LAB3/
+├── README.md          # Project documentation
+├── MARKDOWN_GUIDE.md  # Markdown reference
+├── CHANGELOG.md      # Version history
+├── main.py           # Primary Python script
+└── .gitignore        # Git exclusions
+```
 
 ## Skills Demonstrated
 
-- Git initialisation and repository management
-- Meaningful commits
-- Working with a GitHub remote
-- Markdown headings, lists, tables, and code blocks
+| Skill | Status |
+|----------------------|-------------|
+| Git initialisation | Completed |
+| Meaningful commits | Completed |
+| Remote push / pull | To verify |
+| Markdown docs | Completed |
+| API interaction | To verify |
 
 ## How to Run
 
-### Requirements
-
-- Git
-- Python 3
-
-### Steps
-
-1. Clone the repository.
-2. Navigate to the project folder.
-3. Run the Python script.
-
 ```bash
-git clone https://github.com/ashu2k71-bit/cse103-lab-LAB3.git
+git clone https://github.com/nitindhillon9765-lab/cse103-lab-LAB3.git
 cd cse103-lab-LAB3
 python3 main.py
 ```
 
-## Markdown Documentation
-
-See [Markdown Syntax Reference Guide](MARKDOWN_GUIDE.md)
-for examples of:
-
-- **Bold**, *italic*, and ~~strikethrough~~ text
-- Ordered and unordered lists
-- Inline code and fenced code blocks
-- Hyperlinks and tables
-- Blockquotes and horizontal dividers
-
 ## Key Learning Outcomes
 
-- Configure Git identity and initialise local repositories.
-- Create atomic commits with Conventional Commit messages.
-- Push and pull changes using a GitHub remote.
-- Author structured Markdown documentation.
-
-> Clear documentation helps others understand and use a project.
+- Configured Git identity and initialised repositories.
+- Created atomic commits with Conventional Commit messages.
+- Practised GitHub remote collaboration.
+- Authored structured Markdown documentation.
+- Used headings, tables, badges, links and code blocks.
 
 ## References
 
 - [Pro Git Book](https://git-scm.com/book/en/v2)
 - [GitHub Skills](https://skills.github.com/)
 - [Markdown Guide](https://www.markdownguide.org/)
-
----
-

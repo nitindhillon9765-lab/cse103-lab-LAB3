@@ -1,16 +1,15 @@
 # Markdown Syntax Reference Guide
 
-## Headings
+**Name:** Nitin Dhillon  
+**Roll Number:** 2601730085
 
 # Heading 1
 ## Heading 2
 ### Heading 3
 
-## Text Formatting
+**Bold Text**
 
-**Bold text**
-
-*Italic text*
+*Italic Text*
 
 ~~Strikethrough~~
 
@@ -18,7 +17,7 @@
 
 - Item A
 - Item B
-  - Nested item B1
+  - Nested Item B1
 
 ## Ordered List
 
@@ -27,15 +26,13 @@
 
 ## Inline Code
 
-Use `print("Hello")` to display a message.
+`print("Hello")`
 
 ## Fenced Code Block
 
 ```python
 def greet(name):
     return f"Hello, {name}!"
-
-print(greet("Ashwani"))
 ```
 
 ## Hyperlink
@@ -45,7 +42,7 @@ print(greet("Ashwani"))
 ## Table
 
 | Column 1 | Column 2 | Column 3 |
-|----------|:--------:|----------:|
+|----------|:--------:|---------:|
 | Left | Centre | Right |
 
 ## Blockquote
@@ -55,5 +52,3 @@ print(greet("Ashwani"))
 ## Horizontal Divider
 
 ---
-
-
